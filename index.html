@@ -35,6 +35,8 @@
         .custom-scroll::-webkit-scrollbar { width: 6px; }
         .custom-scroll::-webkit-scrollbar-track { background: transparent; }
         .custom-scroll::-webkit-scrollbar-thumb { background-color: var(--outline); border-radius: 3px; }
+        
+        html { scroll-behavior: smooth; }
     </style>
 </head>
 <body class="h-screen overflow-hidden flex flex-col p-4 gap-4">
@@ -46,7 +48,7 @@
         </div>
         <div class="flex items-center gap-2 bg-[#F0F4F9] px-3 py-1.5 rounded-full border border-[#DCDFE5]">
             <span class="google-symbols text-sm text-[#0B57D0] font-bold">menu_book</span>
-            <span class="text-xs font-medium text-[#444746] mono">STATO: TEORIA STRUTTURATA (V4 MAX)</span>
+            <span class="text-xs font-medium text-[#444746] mono">STATO: TEORIA STRUTTURATA (V5 MAX)</span>
         </div>
     </header>
 
@@ -94,16 +96,25 @@
                 <a href="#time_perception" class="group flex items-start gap-3 p-2.5 rounded-xl hover:bg-[#F0F4F9] transition-all">
                     <span class="google-symbols text-sm text-[#673AB7] mt-1 group-hover:scale-110 transition-transform">schedule</span>
                     <div>
-                        <div class="text-sm font-bold text-[#1B1C1D]">3.1 La Percezione del Tempo</div>
+                        <div class="text-sm font-bold text-[#1B1C1D]">3.1 Percezione del Tempo</div>
                         <div class="text-xs text-[#444746]">Interocezione e Modulazione Informativa</div>
+                    </div>
+                </a>
+                
+                <!-- NUOVA SEZIONE -->
+                 <a href="#empathic_environments" class="group flex items-start gap-3 p-2.5 rounded-xl hover:bg-[#F0F4F9] transition-all border-l-2 border-transparent hover:border-[#0B57D0]">
+                    <span class="google-symbols text-sm text-[#0B57D0] mt-1 group-hover:scale-110 transition-transform">sensors</span>
+                    <div>
+                        <div class="text-sm font-bold text-[#1B1C1D]">3.2 Ambienti Empatici e Aptici</div>
+                        <div class="text-xs text-[#444746]">S.O.I.L. Project: Connessioni ecologiche tramite Wearable</div>
                     </div>
                 </a>
 
                 <a href="#mind_framework" class="group flex items-start gap-3 p-2.5 rounded-xl hover:bg-[#F0F4F9] transition-all">
                     <span class="google-symbols text-sm text-[#146C2E] mt-1 group-hover:scale-110 transition-transform">analytics</span>
                     <div>
-                        <div class="text-sm font-bold text-[#1B1C1D]">4. Validazione: Il Framework MI'N'D</div>
-                        <div class="text-xs text-[#444746]">Indicatori, Polarità e Misurazione</div>
+                        <div class="text-sm font-bold text-[#1B1C1D]">4. La Matrice: Il Framework MI'N'D</div>
+                        <div class="text-xs text-[#444746]">Indicatori e Polarità come Regole di Sistema</div>
                     </div>
                 </a>
 
@@ -152,7 +163,7 @@
                         <div class="bg-[#F0F4F9] p-6 rounded-xl space-y-3 border border-[#DCDFE5] border-l-4 border-l-[#0B57D0]">
                             <h3 class="text-sm font-bold uppercase tracking-wider text-[#041E49] mono flex items-center gap-2"><span class="google-symbols text-sm">search</span> Domanda di Ricerca</h3>
                             <p class="text-base font-medium leading-relaxed text-[#1B1C1D] italic">
-                                "In che modo l’Interaction Design può configurare sequenze spaziali multisensoriali capaci di rimodulare l'intensità e la frequenza degli stimoli spaziali, generando una condizione di ‘soglia’ interattiva che riattivi una presenza consapevole dell’utente nel contesto circostante?"
+                                "In che modo l’Interaction Design può configurare sequenze spaziali multisensoriali capaci di rimodulare l'intensità e la frequenza degli stimoli ambientali, generando una condizione di ‘soglia’ interattiva che riattivi una presenza consapevole dell’utente nel contesto circostante?"
                             </p>
                         </div>
 
@@ -178,7 +189,7 @@
                                 L'esperienza umana quotidiana è intrinsecamente isolata: ogni individuo vive come una <strong>"società di universi-isole"</strong>. Riprendendo le teorie di Henri Bergson, Aldous Huxley postula che la funzione primaria del cervello e del sistema nervoso non sia produttiva, bensì profondamente eliminativa. 
                             </p>
                             <p class="text-sm leading-relaxed text-[#444746]">
-                                Per garantire la sopravvivenza biologica in un ambiente caotico, il cervello agisce come una <strong>valvola di riduzione</strong>, filtrando la massa soverchiante di informazioni cosmiche e lasciando passare solo un "misero rigagnolo" di coscienza pratica. Finendo per confondere i concetti verbali con i dati reali, l'uomo vive in uno stato di assuefazione. L'obiettivo della fase Liminale del progetto è allentare temporaneamente questa valvola, bypassando gli automatismi per raggiungere un risveglio sensoriale.
+                                Per garantire la sopravvivenza biologica in un ambiente caotico, il cervello agisce come una <strong>valvola di riduzione</strong>, filtrando la massa soverchiante di informazioni cosmiche e lasciando passare solo un "misero rigagnolo" di coscienza pratica. Finendo per confondere i concetti verbali con i dati reali, l'uomo vive in uno stato di assuefazione. L'obiettivo della fase Liminale del progetto è allentare temporaneamente questa valvola, bypassando gli automatismi per raggiungere un risveglio sensoriale. L'efficienza riduttiva del cervello può essere ingannata e bypassata attraverso metodi chimici, fisici (deprivazione sensoriale, alterazione del respiro) o psicologici. Quando la valvola diventa permeabile, si ha un <em>decadimento dello spazio e del tempo</em> (la mente smette di misurare le distanze utilitaristiche), la <em>sospensione della volontà</em> e un <em>risveglio sensoriale</em> dove gli oggetti assumono una luce interiore, preternaturale.
                             </p>
                         </div>
                         <div class="space-y-4">
@@ -189,7 +200,7 @@
                             <div class="bg-[#F0F4F9] p-4 rounded-xl space-y-3 border border-[#DCDFE5]">
                                 <h4 class="text-xs font-bold uppercase tracking-wider text-[#041E49] mono">Il Paradigma Salutogenico</h4>
                                 <p class="text-xs leading-relaxed text-[#444746]">
-                                    A differenza dell'approccio patogenico (mirato a curare un malessere insorto), il modello <strong>Salutogenico</strong> (sviluppato da Aaron Antonovsky) è proattivo: mira a creare ambienti che promuovano attivamente la salute e la resilienza. L'Interaction Design interviene qui: progettare un ambiente che prevenga il malessere urbano generando esperienze affettive positive, stupore e riconnessione con il proprio corpo attraverso stimoli mirati.
+                                    A differenza dell'approccio patogenico (mirato a curare un malessere insorto), il modello <strong>Salutogenico</strong> (sviluppato da Aaron Antonovsky) è proattivo: mira a creare ambienti che promuovano attivamente la salute e la resilienza attraverso la prevenzione. Il modello si basa su un <em>framework di flusso</em> di scelte. L'Interaction Design interviene qui: progettare un ambiente che prevenga il malessere urbano generando esperienze affettive positive, stupore e riconnessione con il proprio corpo attraverso stimoli mirati. La progettazione deve mirare a ripristinare l'equilibrio mente-corpo creando spazi che prevengano l'isolamento e la solitudine.
                                 </p>
                             </div>
                         </div>
@@ -203,7 +214,7 @@
                     </div>
 
                     <p class="text-sm leading-relaxed text-[#444746]">
-                        L'installazione non è una stanza statica, ma un percorso dinamico. Ci si affida all'antropologia del processo rituale di <strong>Victor Turner</strong> e <strong>Arnold van Gennep</strong>. La società vive tra due polarità: <strong>la Struttura</strong> (gerarchia, abitudini) e <strong>l'Antistruttura</strong> (la sospensione temporanea delle regole, l'esperienza del <em>Limen</em>). Ogni vera trasformazione percettiva richiede una tripartizione spaziale.
+                        L'installazione non è una stanza statica, ma un percorso dinamico. Ci si affida all'antropologia del processo rituale di <strong>Victor Turner</strong> e <strong>Arnold van Gennep</strong>. La società vive tra due polarità: <strong>la Struttura</strong> (il sistema di relazioni sociali, le gerarchie, i ruoli normativi) e <strong>l'Antistruttura</strong> (l'unità dinamica in cui la società viene assunta in una situazione di "sospensione", l'esperienza del <em>Limen</em>). Ogni vera trasformazione percettiva richiede una tripartizione spaziale (Separazione, Soglia, Riaggregazione) per condurre dalla struttura alla liminalità, per poi riaprire a una struttura rinnovata.
                     </p>
 
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-4">
@@ -211,11 +222,11 @@
                             <span class="text-xs font-bold uppercase tracking-wider text-[#444746] bg-[#F0F4F9] px-2 py-1 rounded-md mono">Fase 1: Preliminale</span>
                             <h4 class="text-md font-bold text-[#0B57D0]">Ingresso (Separazione)</h4>
                             <p class="text-xs text-[#444746] leading-relaxed">
-                                Distacco dalle condizioni ordinarie. L'individuo viene "spogliato" del rumore esterno e del sovraccarico urbano.
+                                Distacco dalle condizioni ordinarie. L'individuo o il gruppo viene distaccato dal punto precedentemente fissato nella struttura sociale e dalle condizioni culturali ordinarie. Viene "spogliato" del rumore esterno e del sovraccarico urbano.
                             </p>
                             <div class="pt-2 border-t border-[#DCDFE5]">
                                 <strong class="text-xs text-[#1B1C1D]">Azione IxD: Onboarding Comportamentale.</strong> 
-                                <span class="text-xs text-[#444746] block mt-1">Il sistema utilizza una "congruenza" rassicurante (es. luci soffuse che assecondano il passo, isolamento acustico) per guadagnare la fiducia dell'utente e portarlo al centro dell'esperienza, abbassando i ritmi circadiani.</span>
+                                <span class="text-xs text-[#444746] block mt-1">Il sistema utilizza una "congruenza" rassicurante (es. luci soffuse che assecondano il passo, isolamento acustico) per guadagnare la fiducia dell'utente e portarlo al centro dell'esperienza, abbassando i ritmi circadiani. Il sistema "legge" lo stato di assuefazione dell'utente per poterlo poi smontare.</span>
                             </div>
                         </div>
 
@@ -223,11 +234,11 @@
                             <span class="text-xs font-bold uppercase tracking-wider text-[#0B57D0] bg-[#D3E3FD] px-2 py-1 rounded-md mono">Fase 2: Liminale</span>
                             <h4 class="text-md font-bold text-[#0B57D0]">La Soglia (Il Limen)</h4>
                             <p class="text-xs text-[#444746] leading-relaxed">
-                                Zona di mezzo ambigua. L'utente diventa <em>tabula rasa</em>, fuori dalle coordinate classiche. Sospensione della Struttura.
+                                Zona di mezzo ambigua. L'utente sfugge alla normale rete classificatoria della società, diventa <em>tabula rasa</em>, fuori dalle coordinate classiche, uno spazio intermedio e ambiguo. Sospensione della Struttura. Se non guidata, questa fase può portare al "Limbo o Inferno" percettivo (la psicosi, l'incapacità di gestire le informazioni extrasensoriali).
                             </p>
                             <div class="pt-2 border-t border-[#0B57D0]/30">
                                 <strong class="text-xs text-[#0B57D0]">Azione IxD: Destrutturazione (Il Glitch).</strong> 
-                                <span class="text-xs text-[#444746] block mt-1">Il sistema introduce <strong>incongruenze cross-modali</strong> volontarie e reattive (es. dissonanza audio-tattile al tocco, o visuo-termica). Il "fallimento" delle aspettative rompe l'assuefazione e costringe alla mindfulness (presenza mentale assoluta). In questa fase il concetto di Limen si manifesta come una disconnessione tra gli stimoli attesi e quelli ricevuti.</span>
+                                <span class="text-xs text-[#444746] block mt-1">Il sistema smette di assecondare l'utente e inizia a sfidarlo, introducendo <strong>incongruenze cross-modali</strong> volontarie e reattive (es. dissonanza audio-tattile al tocco, o visuo-termica). L'assuefazione si rompe perché il "copione" sensoriale abituale non funziona più. L'utente <em>deve</em> essere cosciente del suo corpo qui e ora per capire cosa succede. L'architettura diventa un'interfaccia spaziale attiva che protegge l'utente orchestrando l'esperienza.</span>
                             </div>
                         </div>
 
@@ -235,11 +246,11 @@
                             <span class="text-xs font-bold uppercase tracking-wider text-[#444746] bg-[#F0F4F9] px-2 py-1 rounded-md mono">Fase 3: Postliminale</span>
                             <h4 class="text-md font-bold text-[#0B57D0]">Uscita (Riaggregazione)</h4>
                             <p class="text-xs text-[#444746] leading-relaxed">
-                                Ritorno alla società, ma con un nuovo status e una consapevolezza spaziale e corporea alterata e rigenerata.
+                                Ritorno alla società, ma con un nuovo status e una consapevolezza spaziale e corporea alterata e rigenerata (diritti e doveri ridefiniti).
                             </p>
                             <div class="pt-2 border-t border-[#DCDFE5]">
                                 <strong class="text-xs text-[#1B1C1D]">Azione IxD: Risoluzione (Reward).</strong> 
-                                <span class="text-xs text-[#444746] block mt-1">Ritorno alla congruenza perfetta. Il sistema premia i movimenti lenti e consapevoli armonizzando l'ambiente (es. simula luce naturale, frequenze sonore coese) gratificando psicologicamente l'utente.</span>
+                                <span class="text-xs text-[#444746] block mt-1">Ritorno alla congruenza perfetta. Il sistema restituisce il controllo. Più l'utente compie movimenti lenti, consapevoli o collaborativi, più l'ambiente si "risolve" armonizzandosi (es. le frequenze sonore si accordano, la luce si stabilizza). Il sistema premia la nuova consapevolezza con un'integrazione cross-modale perfetta.</span>
                             </div>
                         </div>
                     </div>
@@ -252,7 +263,7 @@
                     </div>
 
                     <p class="text-sm leading-relaxed text-[#444746]">
-                        Perché il design possa agire come "tramite", deve basarsi sui reali meccanismi neurologici. La neuroscienza dimostra che i sensi interagiscono molto prima di arrivare ai centri superiori del cervello.
+                        Perché il design possa agire come "tramite", deve basarsi sui reali meccanismi neurologici. La neuroscienza dimostra che i sensi non sono moduli indipendenti, ma interagiscono molto prima di arrivare ai centri superiori del cervello.
                     </p>
 
                     <!-- SOTTOSEZIONE: NICOLA BRUNO -->
@@ -260,23 +271,22 @@
                         <h3 class="text-lg font-bold text-[#1B1C1D] flex items-center gap-2"><span class="google-symbols text-[#0B57D0]">psychology</span> Oltre l'Oculocentrismo (Nicola Bruno)</h3>
                         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
                             <div class="bg-[#F0F4F9] p-5 rounded-xl border border-[#DCDFE5] space-y-3">
-                                <h4 class="text-sm font-bold text-[#041E49]">Multimodale vs Multisensoriale</h4>
+                                <h4 class="text-sm font-bold text-[#041E49]">Integrazione Multisensoriale e Multimodalità</h4>
                                 <p class="text-xs leading-relaxed text-[#444746]">
-                                    L'architettura classica è "oculocentrica" (80% input visivo). Spesso il design sinestetico crea solo ambienti <strong>Multimodali</strong>: gli stimoli (visivi, uditivi, tattili) rimangono separati. Il vero salto è l'<strong>Integrazione Multisensoriale</strong>: il cervello fonde segnali diversi in un <em>unico nuovo percetto</em>.
+                                    L'architettura classica si basa quasi esclusivamente sulla percezione visiva ("oculocentrismo"). Spesso i tentativi di design "sinestetico" creano solo ambienti <strong>Multimodali</strong> (l'utente riceve stimoli visivi, uditivi e tattili che, pur essendo legati tematicamente, rimangono separati). Il vero salto di qualità è l'<strong>Integrazione Multisensoriale</strong>: i segnali provenienti da sensi diversi si fondono in un unico nuovo percetto unificato, avvertito in una singola modalità.
                                 </p>
                                 <ul class="text-xs text-[#444746] space-y-1 list-disc list-inside mt-2">
-                                    <li><strong>Illusione del Ventriloquo:</strong> La vista domina l'udito nello spazio. L'integrazione avviene per "congruenza spazio-temporale" (stimoli nello stesso momento e luogo).</li>
-                                    <li><strong>Illusione della Pelle a Pergamena:</strong> Modificare solo il suono dello sfregamento (frequenze alte) altera la sensazione <em>tattile</em> (la pelle sembra più ruvida).</li>
+                                    <li><strong>Illusione del Ventriloquo:</strong> La vista inganna l'udito, facendoci percepire la voce come proveniente dal pupazzo. Avviene per "congruenza spazio-temporale" e segue il principio di "integrazione ottimale" (il cervello dà più peso al senso più affidabile).</li>
+                                    <li><strong>Illusione della Pelle a Pergamena:</strong> Modificare il suono dello sfregamento delle mani fa percepire tattilmente la pelle come più secca o più umida.</li>
                                 </ul>
                             </div>
                             <div class="bg-white p-5 rounded-xl border border-[#DCDFE5] shadow-sm space-y-3">
                                 <h4 class="text-sm font-bold text-[#041E49]">Corrispondenze Cross-modali e Sistema 1</h4>
                                 <p class="text-xs leading-relaxed text-[#444746]">
-                                    Sono associazioni pre-semantiche, spontanee e universali tra stimoli di sensi diversi (es. <em>Effetto Bouba-Kiki</em>: forme curve/suoni dolci vs spigolose/aspri, oppure suoni acuti associati a oggetti in alto/luminosi).
+                                    Sono associazioni pre-semantiche, spontanee e universali tra stimoli di sensi diversi (es. <em>Effetto Bouba-Kiki</em>: forme curve associate a suoni dolci/rotondi, forme spigolose a suoni aspri; oppure suoni acuti associati a oggetti in alto/piccoli/luminosi, suoni gravi a oggetti in basso/grandi/scuri).
                                 </p>
                                 <p class="text-xs leading-relaxed text-[#444746]">
-                                    Appartengono al <strong>Sistema 1</strong> di D. Kahneman (inconscio, veloce, automatico). 
-                                    La <em>congruenza</em> genera fluidità cognitiva (comfort estetico e psicologico). L'<em>incongruenza</em> volontaria costringe il cervello a faticare, generando il "glitch" fastidioso ma essenziale per la Fase Liminale, che costringe l'utente all'attenzione.
+                                    Questi meccanismi sono elaborazioni automatiche e obbligatorie per il nostro cervello (simili all'Effetto Stroop) e appartengono al <strong>Sistema 1</strong> teorizzato da Daniel Kahneman (la parte inconscia e istintiva del pensiero), indipendenti dai fattori culturali. La <em>congruenza</em> genera "facilità cognitiva" (comfort e giudizio estetico positivo). L'<em>incongruenza</em> volontaria costringe il cervello a faticare per processare l'ambiente, generando il "glitch" fastidioso ma essenziale per la Fase Liminale, che costringe l'utente a uscire dall'automatismo.
                                 </p>
                             </div>
                         </div>
@@ -286,8 +296,7 @@
                     <div class="space-y-4">
                         <h3 class="text-lg font-bold text-[#1B1C1D] flex items-center gap-2"><span class="google-symbols text-[#B3261E]">thermostat</span> L'Illusione Termo-Fotometrica (Hue-Heat Hypothesis)</h3>
                         <p class="text-sm leading-relaxed text-[#444746]">
-                            Gli stimoli luminosi innescano reazioni fisiologiche involontarie prima ancora di essere processati psicologicamente. I recettori visivi inviano segnali direttamente all'ipotalamo (che regola la termoregolazione: sudorazione, vasocostrizione, brividi) e all'epitalamo/ghiandola pineale (che regola la secrezione di melatonina, la quale abbassa la temperatura corporea e rilassa il sistema cardiovascolare). <br>
-                            Lo studio di d'Ambrosio Alfano et al. dimostra come la vista possa "hackerare" la termoregolazione. Fissando la temperatura fisica a <strong>20°C</strong> con 300 lux, la sola variazione della temperatura colore della luce altera radicalmente il <em>Thermal Sensation Vote (TSV, scala -3 a +3)</em>. 
+                            Gli stimoli luminosi innescano reazioni fisiologiche involontarie prima ancora di essere processati psicologicamente. I recettori visivi inviano segnali direttamente all'ipotalamo (che regola la termoregolazione: sudorazione, vasocostrizione, brividi). La luce stimola inoltre l'epitalamo e la ghiandola pineale, regolando la secrezione di melatonina (che abbassa la temperatura corporea e rilassa il sistema cardiovascolare). L'ipotesi "Tinta-Calore" dimostra che la temperatura colore della luce altera la sensazione termica a parità di temperatura reale. In un esperimento condotto a una temperatura fisica fissa di <strong>20°C</strong> con illuminamento di 300 lux, si è valutato il <em>Thermal Sensation Vote (TSV, scala -3 a +3)</em>.
                         </p>
                         
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -298,8 +307,8 @@
                                 </div>
                                 <ul class="text-xs text-[#444746] space-y-2">
                                     <li><strong>Sensazione:</strong> Il <strong>59%</strong> percepisce l'ambiente come caldo oggettivo (sensazione di "leggermente caldo").</li>
-                                    <li><strong>Fisiologia:</strong> Aumenta l'attività vasomotoria, il battito sale (fino a +15 bpm), la pressione sanguigna aumenta. Effetto stimolante.</li>
-                                    <li><strong>Illuminamento (Lux):</strong> Esposizioni ad alta intensità luminosa stimolano il sistema nervoso simpatico, innalzando lo stato di allerta e la temperatura corporea.</li>
+                                    <li><strong>Fisiologia:</strong> Aumenta l'attività vasomotoria, il battito sale (fino a +15 battiti al minuto), la pressione sanguigna aumenta. Effetto stimolante.</li>
+                                    <li><strong>Illuminamento (Lux):</strong> Esposizioni ad alta intensità luminosa stimolano il sistema nervoso simpatico, innalzando lo stato di allerta, l'attività vasomotoria e la temperatura corporea.</li>
                                 </ul>
                             </div>
                             <div class="p-5 rounded-xl border-2 border-blue-200 bg-gradient-to-br from-blue-50 to-white shadow-sm">
@@ -308,46 +317,46 @@
                                     <span class="px-2 py-1 bg-blue-100 text-blue-800 text-xs font-bold rounded-md">TSV Medio: +0.32</span>
                                 </div>
                                 <ul class="text-xs text-[#444746] space-y-2">
-                                    <li><strong>Sensazione:</strong> Aumenta senso di freschezza e rilassamento. Le persone "neutrali" balzano dal 34% al 46%, chi sente "leggermente freddo" passa dal 5% al 14%.</li>
-                                    <li><strong>Differenza di Genere:</strong> Le donne sono molto più sensibili a questa incongruenza cross-modale. Sotto luce calda il 54% sente caldo, passando a fredda la percentuale crolla al 34% e la neutralità salta dal 34% al 51%.</li>
-                                    <li><strong>Fisiologia:</strong> Riduzione della frequenza cardiaca (circa 8 bpm in meno) e abbassamento della temperatura cutanea. Livelli bassi di lux (50-130) vengono percepiti come "freschi".</li>
+                                    <li><strong>Sensazione:</strong> Aumenta la sensazione di freschezza e rilassamento. Le persone in stato "neutrale" balzano dal 34% al 46%, quelle che sentono "leggermente freddo" dal 5% al 14%.</li>
+                                    <li><strong>Differenza di Genere:</strong> Le donne sono molto più sensibili a questa incongruenza cross-modale. Sotto luce calda il 54% sente caldo; passando a luce fredda (sempre a 20°C) la percentuale crolla al 34% e la "neutralità termica" assoluta salta dal 34% al 51%.</li>
+                                    <li><strong>Fisiologia:</strong> Riducono la frequenza cardiaca (circa 8 battiti in meno al minuto) e abbassano la temperatura cutanea. Livelli di illuminamento bassi (es. 50-130 lux) vengono percepiti come "freschi".</li>
                                 </ul>
                             </div>
                         </div>
                         <div class="bg-[#F0F4F9] p-4 rounded-xl space-y-3 border border-[#DCDFE5]">
                              <h4 class="text-xs font-bold uppercase tracking-wider text-[#041E49] mono">Il Paradosso Tattile per IxD</h4>
                              <p class="text-xs leading-relaxed text-[#444746]">
-                                 Sebbene il blu sia associato al freddo e il rosso al caldo, gli oggetti di colore scuro o blu scuro assorbono una maggiore quantità di energia radiante rispetto a quelli chiari o rossi. Toccare una superficie blu che si rivela fisicamente più calda di una rossa crea una forte disconferma delle aspettative, generando un disorientamento percettivo. Nella fase Liminale, manipolazioni dinamiche (es. potenziometri per illuminamento o temperatura colore) permettono di orchestrare cortocircuiti cognitivi.
+                                 Un aspetto interessante per la costruzione di interfacce fisiche riguarda il rapporto visuo-tattile. Sebbene il blu sia associato al freddo e il rosso al caldo, gli oggetti di colore scuro (o blu scuro) assorbono una maggiore quantità di energia radiante rispetto a quelli chiari (o rossi). Toccare una superficie blu che si rivela fisicamente più calda di una rossa crea una forte disconferma delle aspettative, generando un disorientamento percettivo. Nella costruzione di ambienti liminali (Soglia), utilizzare sensori (potenziometri, Arduino) per regolare interattivamente la temperatura colore o l'illuminamento in opposizione alle aspettative tattili/termiche, spoglia l'utente delle proprie certezze sensoriali costringendolo ad abbandonare i filtri dell'abitudine.
                              </p>
                         </div>
                     </div>
 
                     <!-- SOTTOSEZIONE: TASSONOMIA SENSORIALE MDPI -->
                     <div class="space-y-4">
-                        <h3 class="text-lg font-bold text-[#1B1C1D] flex items-center gap-2"><span class="google-symbols text-[#146C2E]">category</span> Tassonomia Sensoriale (Case Study Suzhou, MDPI 2025)</h3>
+                        <h3 class="text-lg font-bold text-[#1B1C1D] flex items-center gap-2"><span class="google-symbols text-[#146C2E]">category</span> Tassonomia Sensoriale e Creazione di Atmosfere Emotive</h3>
                         <p class="text-xs leading-relaxed text-[#444746]">
-                            Le 4 strategie di progettazione sensoriale per la costruzione di atmosfere emotive, dove il design non si limita all'estetica ma mira a un'integrazione multisensoriale che modula le risposte psicologiche.
+                            Basandosi sulla fenomenologia della percezione di Merleau-Ponty, il design degli interni contemporaneo sta passando dalla disposizione funzionale alla creazione di "atmosfere emotive". Il corpo non è un recettore passivo, ma il mezzo attraverso cui lo spazio viene vissuto (Natura Incarnata/Embodied). L'Atmosfera (Ambiance) è una sensazione olistica generata dall'interazione di luce, ombra, materiali e colori, che influenza lo stato psicologico. La percezione si scompone in strategie pratiche (come evidenziato nel caso studio della Suzhou Coffee Roasting Factory):
                         </p>
                         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                             <div class="p-4 bg-[#F0F4F9] border border-[#DCDFE5] rounded-xl hover:-translate-y-1 transition-transform">
                                 <span class="google-symbols text-[#B3261E] block mb-2 text-xl">visibility</span>
-                                <h4 class="text-sm font-bold text-[#1B1C1D] uppercase mb-1">Vista</h4>
-                                <p class="text-xs text-[#444746]">Domina la cognizione (80%). Il colore e la luce alterano la percezione della scala e profondità. Toni caldi/scuri comprimono visivamente, toni freddi/chiari espandono. La luce (naturale per i punti focali, artificiale ad alta/bassa intensità per il livello di attenzione) agisce come medium temporale ed emotivo.</p>
+                                <h4 class="text-sm font-bold text-[#1B1C1D] uppercase mb-1">Costruzione Visiva</h4>
+                                <p class="text-xs text-[#444746]">Domina la cognizione (80%). Il <strong>Colore</strong> trasmette emozioni e altera la percezione della scala: toni caldi/scuri comprimono, freddi/chiari espandono. <strong>Luce e Ombra</strong>: la naturale crea punti focali (atmosfere sacrali); l'artificiale si divide in alta intensità (focalizza l'attenzione, aumenta la tensione spaziale) e bassa intensità (atmosfere intime e tranquille). <strong>Linguaggio Formale</strong>: l'uso del contrasto (es. da spazio basso/stretto ad alto/largo), della permeabilità e del ritmo crea impatto emotivo.</p>
                             </div>
                             <div class="p-4 bg-[#F0F4F9] border border-[#DCDFE5] rounded-xl hover:-translate-y-1 transition-transform">
                                 <span class="google-symbols text-[#0B57D0] block mb-2 text-xl">hearing</span>
-                                <h4 class="text-sm font-bold text-[#1B1C1D] uppercase mb-1">Udito</h4>
-                                <p class="text-xs text-[#444746]">Più rapido e avvolgente della vista. Creazione di <em>Soundscapes</em> (paesaggi sonori naturali o artificiali per suggerire identità). Il controllo temporale del suono regola il ritmo di percorrenza. L'interazione sonora immersiva (audio spaziale che reagisce ai movimenti) trasforma l'utente in co-creatore.</p>
+                                <h4 class="text-sm font-bold text-[#1B1C1D] uppercase mb-1">Percezione Uditiva</h4>
+                                <p class="text-xs text-[#444746]">Più rapida e avvolgente della vista. <strong>Soundscape</strong> (Paesaggio Sonoro): uso di suoni naturali o artificiali per suggerire l'identità del luogo e modellare l'umore. <strong>Controllo Temporale</strong>: gestire il ritmo, la durata e l'interruzione del suono regola il tempo percepito e il flusso. <strong>Guida Contestuale e Immersione</strong>: suoni che evocano associazioni visive/emotive (es. rumore di fiamma = calore) o si attivano interattivamente ai gesti/passi, rendendo l'utente "co-creatore" immerso (audio spaziale).</p>
                             </div>
                             <div class="p-4 bg-[#F0F4F9] border border-[#DCDFE5] rounded-xl hover:-translate-y-1 transition-transform">
                                 <span class="google-symbols text-[#146C2E] block mb-2 text-xl">touch_app</span>
-                                <h4 class="text-sm font-bold text-[#1B1C1D] uppercase mb-1">Tatto</h4>
-                                <p class="text-xs text-[#444746]"><strong>Tatto Diretto:</strong> contatto con le superfici fisiche (materiali naturali comunicano calore; metallo/vetro freddezza e modernità). <strong>Tatto Indiretto:</strong> la sensazione tattile "immaginata" (cruciale per la congruenza cross-modale) tramite l'osservazione visiva (es. contrasto pietra fredda/acqua calda), evocando emozioni tattili a livello inconscio.</p>
+                                <h4 class="text-sm font-bold text-[#1B1C1D] uppercase mb-1">Percezione Tattile</h4>
+                                <p class="text-xs text-[#444746]">La "madre dei sensi" (Pallasmaa). <strong>Tatto Diretto</strong>: contatto fisico con le superfici; i materiali naturali (legno, pietra) comunicano calore e autenticità, vetro e metallo comunicano modernità e freddezza. <strong>Tatto Indiretto</strong> (cruciale per IxD): è la sensazione tattile "immaginata" indotta visivamente. Giocare sui contrasti visivi (es. pietra fredda contro acqua termale) evoca emozioni tattili a livello inconscio, senza contatto fisico diretto con la superficie.</p>
                             </div>
                             <div class="p-4 bg-[#F0F4F9] border border-[#DCDFE5] rounded-xl hover:-translate-y-1 transition-transform">
                                 <span class="google-symbols text-[#F9AB00] block mb-2 text-xl">air</span>
-                                <h4 class="text-sm font-bold text-[#1B1C1D] uppercase mb-1">Olfatto / Gusto</h4>
-                                <p class="text-xs text-[#444746]">Bypassa l'elaborazione razionale e innesca la memoria affettiva immediata (<strong>Effetto Proust</strong>). L'integrazione di profumi congruenti rafforza l'identità del luogo e l'immersione. Tecnologie AR/VR iniziano a integrare stimoli olfattivi digitali.</p>
+                                <h4 class="text-sm font-bold text-[#1B1C1D] uppercase mb-1">Olfatto e Gusto</h4>
+                                <p class="text-xs text-[#444746]">L'olfatto bypassa il pensiero razionale e innesca direttamente la memoria emotiva inconscia (<strong>Effetto Proust</strong>). La selezione di profumi congruenti con l'identità dello spazio aumenta l'immersione e la lealtà emotiva al luogo. Tecnologie emergenti AR/VR stanno iniziando a integrare stimoli olfattivi (e gustativi digitali) per amplificare l'immersione spaziale, riducendo l'ansia e favorendo il rilassamento.</p>
                             </div>
                         </div>
                     </div>
@@ -356,86 +365,142 @@
                 <article id="time_perception" class="scroll-mt-6 space-y-6">
                     <div class="flex items-center gap-3 border-b pb-3 border-[#DCDFE5]">
                         <span class="google-symbols text-2xl text-[#673AB7]">schedule</span>
-                        <h2 class="text-xl font-bold">3.1 La Percezione del Tempo: Interocezione e Flusso Informativo</h2>
+                        <h2 class="text-xl font-bold">3.1 Percezione del Tempo: Interocezione e Flusso Informativo</h2>
                     </div>
 
                     <p class="text-sm leading-relaxed text-[#444746]">
-                        Perché la fase Liminale funzioni, è necessario scardinare non solo lo spazio, ma anche il tempo soggettivo. Le moderne teorie neuroscientifiche (es. gli studi di Peter I. Kattan e A.D. Craig) superano l'idea di un "orologio interno" meccanico, proponendo che la percezione del tempo sia una proprietà emergente, profondamente incarnata (<em>embodied</em>) nell'organismo.
+                        Perché la fase Liminale funzioni, è necessario scardinare non solo lo spazio oggettivo, ma anche il tempo soggettivo. L'esperienza del tempo non è legata a un cronometro neurale isolato, ma è una proprietà emergente generata dal corpo. Il testo <em>"Beyond the Five Senses: Does the Human Brain Possess A Sense of Time" (P.I. Kattan)</em> propone che il senso del tempo possa essere considerato a tutti gli effetti un senso interno (legato all'internalità, a differenza dei classici cinque sensi rivolti all'esterno).
                     </p>
 
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4">
                         <div class="bg-white p-5 border border-[#DCDFE5] rounded-xl shadow-sm">
                             <h3 class="text-md font-bold text-[#673AB7] mb-2 flex items-center gap-2">
-                                <span class="google-symbols text-sm">monitor_heart</span> Il Tempo come Interocezione
+                                <span class="google-symbols text-sm">monitor_heart</span> Il Tempo come Integrazione Fisiologica
                             </h3>
                             <p class="text-xs text-[#444746] leading-relaxed">
-                                Il nostro senso del tempo non deriva da un misuratore isolato, ma dall'<strong>Interocezione</strong>, ovvero il monitoraggio continuo da parte del cervello dello stato fisiologico del corpo (battito cardiaco, respiro, temperatura, eccitazione emotiva).
+                                Riprendendo gli studi di A.D. (Bud) Craig, Kattan suggerisce che il senso soggettivo del tempo derivi dall'<strong>Interocezione</strong>: il continuo monitoraggio da parte del cervello dello stato fisiologico del corpo (battito cardiaco, respiro, temperatura, fluttuazioni ormonali, eccitazione emotiva).
                             </p>
                             <p class="text-xs text-[#444746] leading-relaxed mt-2">
-                                <strong>Il Ruolo dell'Insula:</strong> La corteccia insulare funziona come hub centrale. Noi non "misuriamo" il tempo, ma <em>"sentiamo il tempo perché sentiamo noi stessi cambiare"</em>. <br>
-                                Modello classico: <span class="mono bg-gray-100 px-1 rounded">Cervello → Orologio → Tempo</span><br>
-                                Modello incarnato: <span class="mono bg-indigo-50 text-indigo-700 px-1 rounded font-bold">Corpo → Insula → Percezione del Tempo</span>
+                                La <strong>corteccia insulare (Insula)</strong> funge da centro di integrazione (hub) per questi segnali corporei. Non "misuriamo" il tempo in modo astratto; noi <em>"sentiamo il tempo perché sentiamo noi stessi cambiare"</em> all'interno di un panorama fisiologico in costante evoluzione. <br>
+                                Modello classico (Cronometro): <span class="mono bg-gray-100 px-1 rounded">Cervello → Orologio → Tempo</span><br>
+                                Modello incarnato (Interocezione): <span class="mono bg-indigo-50 text-indigo-700 px-1 rounded font-bold">Corpo → Insula → Percezione del Tempo</span>
                             </p>
                         </div>
 
                         <div class="bg-gradient-to-br from-[#EDE7F6] to-white p-5 border border-[#D1C4E9] rounded-xl shadow-sm">
                             <h3 class="text-md font-bold text-[#673AB7] mb-2 flex items-center gap-2">
-                                <span class="google-symbols text-sm">data_usage</span> Il Tempo come Flusso Informativo
+                                <span class="google-symbols text-sm">data_usage</span> L'Ipotesi dell'Integrazione Temporale
                             </h3>
                             <p class="text-xs text-[#444746] leading-relaxed">
-                                La percezione dello scorrere del tempo è direttamente proporzionale al <strong>tasso di cambiamento delle informazioni all'interno dell'organismo</strong>.
+                                Kattan propone un'ipotesi legata alla teoria dell'informazione: l'esperienza soggettiva della durata del tempo è proporzionale al <strong>tasso di cambiamento delle informazioni all'interno dell'organismo</strong>. L'Insula funge da integratore di informazioni biologiche, convertendo il cambiamento corporeo in consapevolezza temporale.
                                 <br><br>
-                                <span class="mono font-bold block text-center bg-white p-2 rounded border border-[#D1C4E9]">Tempo Percepito ∝ ΔI (Flusso di Info)</span>
+                                <span class="mono font-bold block text-center bg-white p-2 rounded border border-[#D1C4E9]">Tempo Percepito ∝ ΔI (Quantità di Info Processate)</span>
                             </p>
                             <ul class="text-xs text-[#444746] list-disc list-inside mt-3 space-y-1">
-                                <li><strong>Basso ΔI (Routine/Noia):</strong> Pochi cambiamenti informativi. Il tempo "rallenta" e pesa.</li>
-                                <li><strong>Alto ΔI (Emergenza/Novità):</strong> Flusso massiccio di info. Il tempo oggettivo sembra scorrere al rallentatore mentre il cervello processa i dettagli, ma a posteriori l'evento appare dilatato.</li>
+                                <li><strong>Basso ΔI (Routine/Noia):</strong> Pochi cambiamenti informativi. Il tempo "si trascina" (i minuti sembrano ore).</li>
+                                <li><strong>Alto ΔI (Emergenza/Novità):</strong> Flusso massiccio di info. Il tempo oggettivo sembra scorrere al rallentatore (l'attenzione iperfocalizzata processa ogni dettaglio), ma a posteriori l'evento appare dilatato. L'infanzia (novità costante) fa sembrare il tempo lungo.</li>
                             </ul>
                         </div>
                     </div>
 
                     <div class="bg-[#F3E5F5] p-4 rounded-xl border border-[#9C27B0]/30 mt-4">
                         <h4 class="text-sm font-bold text-[#4A148C] flex items-center gap-2 mb-2">
-                            <span class="google-symbols text-sm">build</span> Hacking Temporale in Fase 2 (Soglia)
+                            <span class="google-symbols text-sm">build</span> Hacking Temporale e Interocettivo nell'IxD (Fase 2: Soglia)
                         </h4>
                         <p class="text-xs text-[#444746] leading-relaxed">
-                            Questi principi sono perfetti per la destrutturazione liminale. 
-                            <strong>1. Hackerare il ΔI:</strong> Usando l'incongruenza cross-modale (es. feedback aptico freddo e luce visivamente calda), si innalza artificialmente il ΔI. Il cervello deve processare un conflitto di dati, dilatando la percezione di quei secondi di "glitch".
-                            <strong>2. Confusione Interocettiva:</strong> Se l'ambiente pulsa in modo leggermente asincrono rispetto al battito cardiaco o al respiro dell'utente (rilevati da sensori), l'Insula va in confusione. L'utente percepirà uno scollamento tra il proprio corpo e lo spazio, perdendo l'ancoraggio al tempo oggettivo.
+                            Questi principi sono fondamentali per la destrutturazione liminale. <br>
+                            <strong>1. Hackerare il ΔI (Sovraccarico cross-modale):</strong> Si può dilatare la percezione del tempo dell'utente innalzando artificialmente il ΔI tramite incongruenza sensoriale (es. tattile freddo vs vista calda, Hue-Heat). Il cervello è costretto a processare un volume imprevisto di dati contrastanti, facendo percepire quei secondi di "glitch" come molto più lunghi e intensi.<br>
+                            <strong>2. Confusione Interocettiva (Sincronicità sfalsata):</strong> Utilizzando sensori biometrici, l'ambiente interattivo può pulsare (luce o suono) in modo leggermente asincrono rispetto al battito cardiaco o al respiro dell'utente. L'Insula, che cerca costantemente di integrare i ritmi corporei con gli stimoli, va in confusione. L'utente percepirà che il suo corpo e lo spazio sono "fuori fase", perdendo l'ancoraggio alla percezione oggettiva del tempo.
                         </p>
+                    </div>
+                </article>
+                
+                <!-- NUOVA SEZIONE INSERITA: S.O.I.L. E PERCEZIONE APTICA -->
+                <article id="empathic_environments" class="scroll-mt-6 space-y-6">
+                    <div class="flex items-center gap-3 border-b pb-3 border-[#DCDFE5]">
+                        <span class="google-symbols text-2xl text-[#0B57D0]">sensors</span>
+                        <h2 class="text-xl font-bold">3.2 Ambienti Empatici, Aptici e Wearables (S.O.I.L. Project)</h2>
+                    </div>
+
+                    <p class="text-sm leading-relaxed text-[#444746]">
+                        Per tradurre la teoria della percezione corporea e dell'interocezione in sistemi di Interaction Design concreti, è cruciale esplorare le frontiere in cui il corpo umano diventa letteralmente un'estensione sensoriale dell'ambiente (o viceversa). Tecnologie indossabili (wearable) e interfacce aptiche permettono di creare una simbiosi tangibile tra i dati ambientali invisibili e la propriocezione umana.
+                    </p>
+
+                    <div class="grid grid-cols-1 gap-6 mt-4">
+                        <div class="bg-white p-6 rounded-xl border border-[#DCDFE5] shadow-sm space-y-4">
+                            <h3 class="text-md font-bold text-[#0B57D0] flex items-center gap-2">
+                                <span class="google-symbols text-sm">vibration</span> Il Progetto S.O.I.L. (Sensing Outer Identities Landscape)
+                            </h3>
+                            <p class="text-xs text-[#444746] leading-relaxed">
+                                Sviluppato dall'artista e ricercatrice <strong>Letizia Artioli</strong> (in collaborazione con UpToEarth Italia nell'ambito del programma europeo S+T+Arts MUSAE), il progetto S.O.I.L. rappresenta un caso studio emblematico di come la tecnologia possa creare una connessione empatica e somatica tra il corpo umano e l'ecosistema. Il progetto si basa sul concetto di <em>"Bio-Intelligent Data"</em>, esplorando la profonda interconnessione tra corpo umano e suolo attraverso processi sensoriali e propriocettivi incorporati in una tecnologia wearable innovativa.
+                            </p>
+                            
+                            <div class="bg-[#F0F4F9] p-4 rounded-xl space-y-3 border-l-4 border-[#0B57D0]">
+                                <h4 class="text-xs font-bold text-[#041E49] uppercase tracking-wider">La Fisicalizzazione dei Dati Invisibili</h4>
+                                <p class="text-xs text-[#444746] leading-relaxed">
+                                    L'iniziativa mira a sviluppare un dispositivo indossabile che funga da "ponte sensoriale" tra il corpo umano e il paesaggio (in particolare i terreni agricoli/suolo), trasmettendo e amplificando flussi di dati ambientali raccolti tramite dispositivi IoT. Il sistema traduce variazioni ambientali invisibili (come l'umidità, la salute del suolo, le frequenze sonore o le onde elettromagnetiche) in <strong>stimoli tattili (haptic feedback), vibrazioni e sonificazioni dirette sul corpo (sonic stimuli)</strong>.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-[#F3E5F5] p-5 rounded-xl border border-[#9C27B0]/30 shadow-sm">
+                                <h4 class="text-sm font-bold text-[#4A148C] mb-2">Il Concetto di "Attunement" (Sintonizzazione)</h4>
+                                <p class="text-xs text-[#444746] leading-relaxed">
+                                    Al centro dell'esplorazione di Artioli vi è il concetto di <em>Attunement</em>: il portatore del dispositivo si sintonizza iterativamente con i ritmi dinamici del suolo. Questa interazione ibrida favorisce una "consapevolezza incarnata" (embodied awareness) della vitalità dell'ambiente. Il corpo umano smette di essere un osservatore passivo e diventa un sensore esso stesso, percependo i pattern nascosti della terra e creando una relazione simbiotica tra esseri umani, non-umani e ambiente.
+                                </p>
+                            </div>
+                            
+                            <div class="bg-[#E8F5E9] p-5 rounded-xl border border-[#4CAF50]/30 shadow-sm">
+                                <h4 class="text-sm font-bold text-[#1B5E20] mb-2">Implicazioni per l'IxD e il Benessere</h4>
+                                <p class="text-xs text-[#444746] leading-relaxed">
+                                    Tradurre dati ambientali complessi in scambi tattili e intimi (intimità tattile e consapevolezza ecologica) permette di dare "voce" a ecosistemi trascurati (come il microbioma del suolo). Dal punto di vista della progettazione spaziale, questo approccio olistico dimostra come stimoli sensoriali diretti sulla pelle possano riconnettere gli individui al valore intrinseco dello spazio, agendo come veicoli per la rigenerazione ecologica e sensoriale (emotiva) e promuovendo l'empatia verso l'ambiente e, di riflesso, il benessere psicofisico.
+                                </p>
+                            </div>
+                        </div>
                     </div>
                 </article>
 
                 <article id="mind_framework" class="scroll-mt-6 space-y-6">
                     <div class="flex items-center gap-3 border-b pb-3 border-[#DCDFE5]">
                         <span class="google-symbols text-2xl text-[#146C2E]">analytics</span>
-                        <h2 class="text-xl font-bold">4. Validazione: Il Framework MI'N'D e gli Scenari Mindscape</h2>
+                        <h2 class="text-xl font-bold">4. La Matrice: Il Framework MI'N'D e le Polarità</h2>
                     </div>
 
                     <p class="text-sm leading-relaxed text-[#444746]">
-                        Per quantificare l'efficacia del progetto è necessario uno strumento per misurare gli effetti psicologici dell'installazione. Il framework <strong>MI'N'D (Mindscape Indicators and Dimensions)</strong>, sviluppato da Emilio Lonardo, integra la valutazione della salute mentale nello spazio (collegandosi anche al framework GAPS: Green, Active, Prosocial, Safe). Il MI'N'D è un framework operativo su due livelli: Indicatori (per misurare e parametrizzare) e Dimensioni (per orientare il concept).
+                        Il framework <strong>MI'N'D (Mindscape Indicators and Dimensions)</strong>, sviluppato da Emilio Lonardo, integra la valutazione della salute mentale nello spazio (collegandosi anche al framework GAPS: Green, Active, Prosocial, Safe). La ricerca si prefigge di utilizzare il MI'N'D <strong>esclusivamente come matrice generativa di progetto</strong>: gli indicatori teorici (Quantità, Età, Densità) vengono tradotti in parametri operativi hardware, software e materici (es. l'indicatore "Età" guida la texture e la "memoria" tattile dei materiali, la "Densità" regola l'illuminazione), per definire le regole di comportamento (input/output) dell'installazione spaziale interattiva, creando le dinamiche necessarie a indurre lo stato di soglia.
                     </p>
 
                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-4">
                         <!-- INDICATORI -->
                         <div class="space-y-4">
-                            <h3 class="text-md font-bold text-[#146C2E] flex items-center gap-2"><span class="google-symbols text-sm">tune</span> I 7+7 Indicatori (KPI di Progetto)</h3>
-                            <p class="text-xs text-[#444746] mb-2">Utilizzati in fase di analisi e per valutare gli effetti dell'installazione interattiva (il sistema reagisce modificando questi parametri):</p>
+                            <h3 class="text-md font-bold text-[#146C2E] flex items-center gap-2"><span class="google-symbols text-sm">tune</span> I 7+7 Indicatori (Parametri di Progetto)</h3>
+                            <p class="text-xs text-[#444746] mb-2">Strumenti di misurazione per l'analisi dello stato di un luogo e per orientare il processo decisionale:</p>
                             
                             <div class="space-y-3">
                                 <div class="bg-white border-l-4 border-[#0B57D0] p-3 rounded-r-xl shadow-sm">
-                                    <h4 class="text-xs font-bold text-[#1B1C1D] uppercase mb-1">Indicatori Espressivi (Ambiente Fisico/Input di Sistema)</h4>
-                                    <p class="text-xs text-[#444746] leading-relaxed">
-                                        Definiscono i parametri manipolabili dagli algoritmi IxD: <br>
-                                        <strong>Quantità</strong> (n. di stimoli), <strong>Età</strong> (tempo dall'intervento, influenza l'autenticità), <strong>Disponibilità</strong> (probabilità di accesso all'interazione), <strong>Distanza</strong> (distanza tra fuochi/utente, influenza l'intimità), <strong>Esposizione</strong> (tempo di permanenza, indica appartenenza), <strong>Densità</strong> (concentrazione di stimoli = potenziale stress/focus o sovraccarico), <strong>Dimensione</strong> (proporzioni spaziali e altezza in rapporto al corpo).
-                                    </p>
+                                    <h4 class="text-xs font-bold text-[#1B1C1D] uppercase mb-1">Indicatori Espressivi (Dati tangibili/quantificabili dell'ambiente fisico)</h4>
+                                    <ul class="text-xs text-[#444746] leading-relaxed space-y-1 list-disc list-inside">
+                                        <li><strong>Quantità (n):</strong> Numero degli elementi (es. alberi, corpi illuminanti, attività).</li>
+                                        <li><strong>Età (mesi/anni):</strong> Tempo trascorso dalla realizzazione o ultimo intervento. Influenza autenticità e affetto (uno spazio vissuto genera appartenenza; uno nuovo ma trascurato genera insicurezza).</li>
+                                        <li><strong>Disponibilità (n/x):</strong> Probabilità per un individuo di accedere a un elemento (attrezzature o attività).</li>
+                                        <li><strong>Distanza (m):</strong> Misura tra punti focali/attività. Influenza positivamente/negativamente il desiderio di intimità.</li>
+                                        <li><strong>Esposizione (tempo):</strong> Valore della presenza in un luogo. Un'alta esposizione segnala forte senso di appartenenza.</li>
+                                        <li><strong>Densità o Concentrazione:</strong> Presenza relativa di un fattore (persone, elementi naturali, suoni). Può aumentare l'identità ma anche elevare lo stress.</li>
+                                        <li><strong>Dimensione (m o mq):</strong> Scala spaziale. Es. uno spazio piccolo circondato da edifici alti induce disagio/insoddisfazione.</li>
+                                    </ul>
                                 </div>
                                 <div class="bg-white border-l-4 border-[#F9AB00] p-3 rounded-r-xl shadow-sm">
-                                    <h4 class="text-xs font-bold text-[#1B1C1D] uppercase mb-1">Indicatori Percettivi (Risposta dell'Utente/Metriche di Valutazione)</h4>
-                                    <p class="text-xs text-[#444746] leading-relaxed">
-                                        I feedback qualitativi generati dall'esperienza da misurare per validare la tesi:<br>
-                                        <strong>Qualità</strong> (manutenzione, favorisce supporto reciproco), <strong>Sicurezza (Security)</strong> (favorisce attaccamento e interazione), <strong>Riconoscibilità</strong> (identità degli stimoli), <strong>Accessibilità</strong> (capacità di accogliere), <strong>Attaccamento</strong> (senso di appartenenza), <strong>Autenticità</strong> (abbassa stress, incoraggia l'uso), <strong>Controllabilità</strong> (senso di agency e padronanza sull'interfaccia spaziale).
-                                    </p>
+                                    <h4 class="text-xs font-bold text-[#1B1C1D] uppercase mb-1">Indicatori Percettivi (Dati qualitativi ed emozionali/Risposta utente)</h4>
+                                    <ul class="text-xs text-[#444746] leading-relaxed space-y-1 list-disc list-inside">
+                                        <li><strong>Qualità:</strong> Manutenzione percepita. Favorisce appartenenza, impegno sociale, supporto e autostima.</li>
+                                        <li><strong>Sicurezza (Security):</strong> Grado in cui uno spazio è percepito sicuro. Favorisce l'attaccamento e le relazioni.</li>
+                                        <li><strong>Riconoscibilità:</strong> Riconoscimento in base a caratteristiche fisiche, immateriali, attività o elementi identitari.</li>
+                                        <li><strong>Accessibilità:</strong> Capacità percepita del luogo di accogliere le persone (in base a caratteristiche fisiche, sociali, ostacoli).</li>
+                                        <li><strong>Attaccamento:</strong> Senso di appartenenza.</li>
+                                        <li><strong>Autenticità:</strong> Un luogo autentico migliora l'autostima e abbassa lo stress.</li>
+                                        <li><strong>Controllabilità:</strong> Senso di controllo degli individui sullo spazio (visione d'insieme o personalizzazione temporanea).</li>
+                                    </ul>
                                 </div>
                             </div>
                         </div>
@@ -443,19 +508,19 @@
                         <!-- 10 POLARITA' E SCENARI -->
                         <div class="space-y-4">
                             <h3 class="text-md font-bold text-[#146C2E] flex items-center gap-2"><span class="google-symbols text-sm">compare_arrows</span> Le 10+10 Dimensioni (Polarità)</h3>
-                            <p class="text-xs text-[#444746] mb-2">Guidano il brainstorming e settano il tono comportamentale dell'esperienza (da usare per definire il "brief" di ogni fase liminale):</p>
+                            <p class="text-xs text-[#444746] mb-2">Estratte dalla letteratura e usate come principi guida per il brainstorming e settare il tono comportamentale dell'esperienza:</p>
                             
-                            <ul class="grid grid-cols-2 gap-x-4 gap-y-2 text-xs text-[#444746] bg-[#F0F4F9] p-3 rounded-xl border border-[#DCDFE5]">
-                                <li><strong class="text-[#0B57D0]">Wild ↔ Anthropic:</strong> (Natura vs Artificiale) Equilibrio per evitare ostilità.</li>
-                                <li><strong class="text-[#0B57D0]">Flexible ↔ Fixed:</strong> (Trasformabilità vs Staticità) Flessibilità aumenta agency; troppa genera caos.</li>
-                                <li><strong class="text-[#0B57D0]">Vibrant ↔ Flat:</strong> Alta attività aumenta autostima/stress vs calma/apatia.</li>
-                                <li><strong class="text-[#0B57D0]">Vernacular ↔ Exotic:</strong> Coerenza contestuale (calma) vs novita/mistero.</li>
-                                <li><strong class="text-[#0B57D0]">Wide ↔ Narrow:</strong> Ampiezza dà controllo; restringimento focalizza o inquieta.</li>
-                                <li><strong class="text-[#0B57D0]">Inclusive ↔ Exclusive:</strong> Integrazione sociale vs senso temporaneo di status.</li>
-                                <li><strong class="text-[#0B57D0]">Atmospheric ↔ Concrete:</strong> Dialogo empatico multisensoriale vs materialità evidente.</li>
-                                <li><strong class="text-[#0B57D0]">Relaxing ↔ Exciting:</strong> Bilanciamento tra contemplazione passiva e azione ludica/esplorativa.</li>
-                                <li><strong class="text-[#0B57D0]">Secure ↔ Inventive:</strong> Ordine prevedibile vs indeterminatezza e mistero spaziale.</li>
-                                <li><strong class="text-[#0B57D0]">Collective ↔ Personal:</strong> Connessione di gruppo vs isolamento riflessivo.</li>
+                            <ul class="grid grid-cols-1 gap-y-2 text-xs text-[#444746] bg-[#F0F4F9] p-3 rounded-xl border border-[#DCDFE5]">
+                                <li><strong class="text-[#0B57D0]">Wild ↔ Anthropic:</strong> (Natura vs Artificiale). La natura fa bene, ma ambienti troppo selvaggi possono essere repulsivi. L'autentico ambiente costruito favorisce l'appartenenza. Serve equilibrio.</li>
+                                <li><strong class="text-[#0B57D0]">Flexible ↔ Fixed:</strong> (Trasformabilità). La flessibilità permette di personalizzare, aumentando autostima. Troppa flessibilità perde identità e genera confusione.</li>
+                                <li><strong class="text-[#0B57D0]">Vibrant ↔ Flat:</strong> (Concentrazione di attività). Il vibrante contribuisce all'autostima, ma l'eccesso causa affaticamento (stress). Spazi piatti riducono l'intenzionalità.</li>
+                                <li><strong class="text-[#0B57D0]">Vernacular ↔ Exotic:</strong> Luoghi coerenti col contesto (vernacolare) infondono calma e riducono lo stress. Luoghi esotici stimolano l'attenzione e il mistero. Ambienti troppo decontestualizzati degradano rapidamente.</li>
+                                <li><strong class="text-[#0B57D0]">Wide ↔ Narrow:</strong> Le grandi aree offrono controllo spaziale e sicurezza. Spazi troppo dispersivi senza segni hanno l'effetto opposto. I luoghi affollati ("stretti") possono generare insicurezza ma soddisfare il desiderio di mistero.</li>
+                                <li><strong class="text-[#0B57D0]">Inclusive ↔ Exclusive:</strong> Lo spazio inclusivo integra gruppi, generando incontri arricchenti. Paradossalmente, avere accesso a luoghi "esclusivi" può aumentare l'autostima temporanea.</li>
+                                <li><strong class="text-[#0B57D0]">Atmospheric ↔ Concrete:</strong> Lo spazio atmosferico dialoga con l'empatia dell'utente, stimolando i componenti "soft" e tutto lo spettro sensoriale, aumentando creatività e vitalità.</li>
+                                <li><strong class="text-[#0B57D0]">Relaxing ↔ Exciting:</strong> Gli ambienti urbani devono bilanciare attrezzature per il relax e la contemplazione passiva con spazi per l'esplorazione attiva, il gioco e lo sport (preferibilmente vicino alla natura).</li>
+                                <li><strong class="text-[#0B57D0]">Secure ↔ Inventive:</strong> Le persone cercano sicurezza nell'ordine. Tuttavia, spazi troppo controllabili, fissi e "sicuri" soffocano l'interesse. La dimensione "inventiva" introduce mistero e indeterminatezza (es. percorsi curvi).</li>
+                                <li><strong class="text-[#0B57D0]">Collective ↔ Personal:</strong> La componente sociale richiede spazi per connettersi (collettivo) ma anche spazi per isolarsi (personale). Entrambi migliorano autostima e appartenenza.</li>
                             </ul>
 
                             <h3 class="text-md font-bold text-[#146C2E] pt-2">I 6 Scenari Urban Mindscapes</h3>
@@ -465,7 +530,7 @@
                                 <li><strong>Branded:</strong> Identità forte che genera appartenenza.</li>
                                 <li><strong>Performed:</strong> Spazio come palcoscenico per l'espressione/appropriazione.</li>
                                 <li><strong>Social:</strong> Piazze fisiche/digitali per connessioni.</li>
-                                <li><strong>Augmented:</strong> La tecnologia (sensori, IxD) rende l'ambiente "senziente", creando un nuovo animismo relazionale. L'ambiente comunica e reagisce.</li>
+                                <li><strong>Augmented:</strong> La tecnologia rende l'ambiente "senziente" (nuovo animismo relazionale). L'ambiente comunica, reagisce, misura parametri e si adatta alla condizione dell'individuo.</li>
                             </ul>
                         </div>
                     </div>
@@ -483,22 +548,22 @@
 
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs leading-relaxed mt-4">
                         <div class="bg-[#FFF8E1] p-4 rounded-xl border border-[#F9AB00]/30 space-y-3">
-                            <h3 class="text-sm font-bold text-[#F9AB00] uppercase tracking-wider">Percezione Embodied</h3>
+                            <h3 class="text-sm font-bold text-[#F9AB00] uppercase tracking-wider">Percezione Embodied (Incarnata)</h3>
                             <p class="text-[#444746]">
                                 <strong>Maurice Merleau-Ponty:</strong> La percezione non è un processo cognitivo passivo, ma un incontro somatico. Il corpo non è "nello" spazio, ma è il mezzo attraverso cui lo spazio viene vissuto (la <em>carne del mondo</em>). Non possiamo separarci dall'ambiente.
                             </p>
                             <p class="text-[#444746]">
-                                <strong>Juhani Pallasmaa:</strong> Critica alla dittatura oculocentrica dell'architettura moderna. L'esperienza spaziale deve generare empatia; il tatto è la "madre di tutti i sensi". Progettare per la fenomenologia significa creare per il corpo vissuto, non per l'intelletto astratto. La percezione multisensoriale e la presenza fisica sono fondamentali (soprattutto in risposta all'era post-COVID).
+                                <strong>Juhani Pallasmaa:</strong> Critica alla dittatura oculocentrica dell'architettura moderna. L'esperienza spaziale deve generare empatia; il tatto è la "madre di tutti i sensi" ed estensione di vista, udito, naso e bocca. Progettare per la fenomenologia significa creare per il corpo vissuto, non per l'intelletto astratto. "Toccando un oggetto, si tocca il tempo".
                             </p>
                         </div>
 
                         <div class="bg-white p-4 rounded-xl border border-[#DCDFE5] shadow-sm space-y-3">
                             <h3 class="text-sm font-bold text-[#1B1C1D] uppercase tracking-wider">Atmosfere e Azioni (Affordance)</h3>
                             <p class="text-[#444746]">
-                                <strong>Gernot Böhme (Teoria dell'Atmosfera):</strong> L'atmosfera è un campo relazionale pre-cognitivo. Gli elementi immateriali (luce, suono, temperatura) agiscono come modulatori affettivi che orchestrano l'immersione emotiva dell'utente prima della razionalizzazione, rendendo lo spazio un'esperienza dinamica.
+                                <strong>Gernot Böhme (Teoria dell'Atmosfera):</strong> L'atmosfera è un campo relazionale pre-cognitivo. Gli elementi immateriali (luce, toni, colori, suono, temperatura) agiscono come agenti affettivi che orchestrano l'immersione spaziale ed emotiva dell'utente prima della razionalizzazione.
                             </p>
                             <p class="text-[#444746]">
-                                <strong>J.J. Gibson & D. Norman (Affordance):</strong> La percezione è legata all'azione. L'ambiente suggerisce le interazioni possibili. Le affordance dipendono dall'individuo e dal contesto. L'IxD spaziale deve saper usare le affordance <em>esplicite</em> per guidare, e hackerare quelle <em>nascoste o implicite</em> per generare stupore, richiedendo nuove forme di interazione corporea e anticipando creativamente i movimenti.
+                                <strong>J.J. Gibson & D. Norman (Affordance):</strong> La percezione è legata all'azione. Gli oggetti e gli ambienti suggeriscono le interazioni possibili. Le affordance dipendono dalle caratteristiche fisiche e dall'individuo. L'IxD spaziale deve saper usare le affordance <em>esplicite</em> per guidare, e hackerare quelle <em>nascoste o implicite</em> per generare stupore. La progettazione deve favorire il "senso di luogo" (attaccamento, identità).
                             </p>
                         </div>
                     </div>
@@ -511,7 +576,7 @@
                     </div>
 
                     <p class="text-sm leading-relaxed text-[#444746]">
-                        Il testo "Designing with the Body" critica l'approccio dualistico dell'HCI classica che separa mente e corpo, proponendo il <strong>Soma Design</strong>: progettare per l'intero essere umano (il <em>Soma</em>, fusione di corpo, mente ed emozione) e non solo per il cervello logico. Non esiste un corpo "naturale": l'uomo adatta dinamicamente i suoi movimenti alla cultura e agli strumenti (anche il gesto dello "swipe" è progettato, non innato). L'obiettivo è superare l'interazione basata sul dialogo simbolico per un'interazione estetica, sentita e basata sul movimento.
+                        Il testo "Designing with the Body" di Kristina Höök critica l'approccio dualistico (Mente vs Corpo / Uomo vs Macchina) dell'HCI classica. Propone il <strong>Soma Design</strong>: l'idea che il design debba smettere di trattare l'utente come un cervello in una vasca che impartisce comandi, e iniziare a trattarlo come un'entità complessa (il <em>Soma</em>, fusione di muscoli, nervi, emozioni e sensazioni). Non c'è separazione tra mente, corpo e contesto sociale. Non esiste un gesto "naturale" (es. lo "swipe" dell'iPhone è progettato, ma funziona per la sua estetica fluida, la <em>pliability</em>). L'obiettivo è superare l'interazione utilitaristica basata sul linguaggio per un'interazione estetica basata sul corpo vissuto.
                     </p>
 
                     <div class="space-y-4 mt-6">
@@ -520,71 +585,73 @@
                             <div class="bg-[#F0F4F9] p-4 rounded-xl">
                                 <h4 class="text-sm font-bold text-[#041E49] mb-1">Primacy of Movement (M. Sheets-Johnstone)</h4>
                                 <p class="text-xs text-[#444746] leading-relaxed">
-                                    Il movimento viene *prima* del linguaggio ed è la base della nostra intelligenza (<em>Kinetic Bodily Logos</em>). Pensiamo muovendoci, in dialogo continuo con l'ambiente (come la vespa che adatta il percorso). C'è una <strong>congruenza dinamica indissolubile tra movimento ed emozione</strong>: un'emozione non è un concetto astratto, ma un'attivazione muscolare e sensoriale (es. la paura è muscoli tesi, cambi di direzione).
+                                    Il movimento viene *prima* del linguaggio ed è la base della nostra intelligenza (<em>Kinetic Bodily Logos</em>). Gli esseri umani creano significato muovendosi nel mondo. Non siamo organismi linguistici che si muovono, ma esseri in movimento da cui scaturisce la logica. C'è una <strong>congruenza dinamica indissolubile tra movimento ed emozione</strong> (<em>esmotion</em>): l'emozione è un'attivazione muscolare e sensoriale (es. la tensione della paura).
+                                    <em>Istruzione IxD:</em> Non progettare interfacce che richiedono istruzioni testuali, ma interazioni basate su pattern di movimento (es. respiro, inclinazione, pressione).
                                 </p>
                             </div>
                             <div class="bg-[#F0F4F9] p-4 rounded-xl">
                                 <h4 class="text-sm font-bold text-[#041E49] mb-1">La Somaestetica (R. Shusterman)</h4>
                                 <p class="text-xs text-[#444746] leading-relaxed">
-                                    Il corpo è lo "strumento degli strumenti". La percezione estetica può essere allenata per percepire sfumature sottili. L'estetica è un'abilità attiva di apprezzamento. Il design deve puntare a <strong>rompere le abitudini</strong> (<em>Disrupting the Habitual</em>), inducendo lentezza (<em>Slowing Down</em>) per risvegliare l'utente da un'interazione apatica (es. esplorare respiri diversi, movimenti non abituali come nel Metodo Feldenkrais).
+                                    Unisce "Soma" (corpo vivo) e "Aesthetics" (percezione sensoriale). L'estetica è un'abilità attiva di apprezzamento che può essere allenata. L'obiettivo è vivere vite migliori prestando attenzione alle sensazioni ordinarie. Per raggiungere la consapevolezza, il design deve puntare a <strong>rompere le abitudini</strong> (<em>Disrupting the Habitual</em>), introducendo ad esempio lentezza (<em>Slowing Down</em>) per risvegliare l'utente (come fa il metodo Feldenkrais con movimenti insoliti e millimetrici).
                                 </p>
                             </div>
                         </div>
                     </div>
 
                     <div class="space-y-4">
-                        <h3 class="text-lg font-bold text-[#1B1C1D] border-l-4 border-[#146C2E] pl-3">Teoria del Soma Design (I 4 Criteri)</h3>
+                        <h3 class="text-lg font-bold text-[#1B1C1D] border-l-4 border-[#146C2E] pl-3">Teoria del Soma Design (I 4 Criteri per IxD)</h3>
+                        <p class="text-xs text-[#444746]">Un progetto di Soma Design non offre regole auree fisse, ma si riconosce se rispetta quattro elementi:</p>
                         <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-[#444746]">
                             <li class="bg-white p-3 border border-[#DCDFE5] rounded-xl shadow-sm">
-                                <strong class="text-[#146C2E] block text-sm mb-1">1. Materiali Sociodigitali:</strong> L'interazione non avviene con plastica o silicio, ma con materiali "vivi" (algoritmi, sensori, dati) che devono modellarsi sui ritmi biologici umani e sociali. Il "soma" stesso è materiale di design.
+                                <strong class="text-[#146C2E] block text-sm mb-1">1. Materiali Sociodigitali:</strong> L'interazione non avviene con plastica, ma con materiali (algoritmi, sensori, dati) che devono "rimare" con i ritmi biologici e muscolari. Il corpo stesso (Soma) è il materiale di design.
                             </li>
                             <li class="bg-white p-3 border border-[#DCDFE5] rounded-xl shadow-sm">
-                                <strong class="text-[#146C2E] block text-sm mb-1">2. Interattività (Dynamic Gestalt):</strong> Il focus non è sull'oggetto statico, ma sul comportamento temporale che si sviluppa nel dialogo continuo tra l'utente e il sistema (il ritmo, il tempo, l'estetica dell'interazione nel tempo).
+                                <strong class="text-[#146C2E] block text-sm mb-1">2. Interattività (Dynamic Gestalt):</strong> L'esperienza non è la somma degli input, ma un'integrazione olistica nel tempo. Il focus è sul comportamento temporale e sul dialogo continuo tra utente e sistema (una danza interattiva, non un comando-esecuzione).
                             </li>
                             <li class="bg-white p-3 border border-[#DCDFE5] rounded-xl shadow-sm">
-                                <strong class="text-[#146C2E] block text-sm mb-1">3. Perpetuo stato di "essere progettato":</strong> Il sistema prende significato solo nell'uso; l'utente lo "ri-progetta" continuamente interagendovi e interpretandolo.
+                                <strong class="text-[#146C2E] block text-sm mb-1">3. Perpetuo stato di "essere progettato":</strong> Il significato si crea nell'uso. L'installazione non è mai finita, ma si adatta costantemente al respiro o al movimento, venendo ri-progettata dall'utente.
                             </li>
                             <li class="bg-white p-3 border border-[#DCDFE5] rounded-xl shadow-sm">
-                                <strong class="text-[#146C2E] block text-sm mb-1">4. Esperienza Somatica:</strong> L'obiettivo finale non è completare un task, ma migliorare l'apprezzamento sensoriale e la consapevolezza corporea dell'utente (Somaesthetic Appreciation), orchestrando l'esperienza come un tutto unico.
+                                <strong class="text-[#146C2E] block text-sm mb-1">4. Esperienza Somatica:</strong> L'obiettivo finale non è completare un task o curare il corpo come macchina, ma migliorare l'apprezzamento sensoriale, l'empatia intersoggettiva e la presenza mentale (anche attivando il sistema parasimpatico per il rilassamento).
                             </li>
                         </ul>
                     </div>
 
                     <div class="space-y-4">
-                        <h3 class="text-lg font-bold text-[#1B1C1D] border-l-4 border-[#F9AB00] pl-3">Concetti Generativi e Qualità (Il Toolkit per IxD)</h3>
+                        <h3 class="text-lg font-bold text-[#1B1C1D] border-l-4 border-[#F9AB00] pl-3">Concetti Generativi e Qualità Esperienziali</h3>
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                             <div class="space-y-2">
                                 <h4 class="text-sm font-bold text-[#1B1C1D]">Strong Concepts (Meccaniche di interazione)</h4>
                                 <ul class="list-disc list-inside text-xs text-[#444746] space-y-1">
-                                    <li><strong>Biofeedback Loops:</strong> Il sistema riflette i ritmi autonomi (es. respiro, battito cardiaco via app BrightHearts) spingendo l'attenzione all'interno (Sistema Nervoso Parasimpatico).</li>
-                                    <li><strong>Affective Loops:</strong> L'utente compie un gesto fisico "emotivo", il sistema risponde confermandolo, in un ciclo di contagio emozionale.</li>
-                                    <li><strong>Somaesthetic Touch:</strong> Usare il tatto per creare empatia e connessione, esplorando la materialità e la poetica dell'interazione.</li>
-                                    <li><strong>Kinesthetic Mimicry:</strong> Imitare movimenti del mondo reale nell'interfaccia per innescare specifiche emozioni (i movimenti *full-body* sono i più coinvolgenti).</li>
-                                    <li><strong>Somaesthetic Appreciation Design:</strong> Unire guida sottile, spazio protetto, corrispondenza intima (ritmo) e articolazione per favorire l'ascolto interiore (es. Soma Mat, Breathing Light).</li>
+                                    <li><strong>Biofeedback Loops:</strong> Il sistema rispecchia ritmi autonomi (respiro, cuore) rendendoli palpabili tramite luce o suono (es. app BrightHearts), portando l'attenzione all'interno e favorendo la calma.</li>
+                                    <li><strong>Affective Loops:</strong> Ciclo chiuso di contagio emotivo. L'utente esprime un'emozione fisica, il sistema risponde confermandola e amplificandola.</li>
+                                    <li><strong>Somaesthetic Touch:</strong> Usare il tatto (diretto e indiretto) come canale di empatia e vulnerabilità (es. Mediated Body e il contatto tra sconosciuti).</li>
+                                    <li><strong>Kinesthetic Mimicry:</strong> Imitazione di movimenti fisici reali nell'interfaccia. I movimenti *full-body* innescano stati emotivi profondi (es. danzare sincronizzati).</li>
+                                    <li><strong>Somaesthetic Appreciation Design:</strong> Interazioni di *Subtle Guidance* (guidare l'attenzione lentamente da una parte all'altra del corpo), proteggendo l'utente dalle distrazioni (*Making Space*) con feedback intimamente sincronizzati ai ritmi biologici, favorendo l'ascolto interiore.</li>
                                 </ul>
                             </div>
                             <div class="space-y-2">
-                                <h4 class="text-sm font-bold text-[#1B1C1D]">Experiential Qualities (Il "feel" del sistema)</h4>
+                                <h4 class="text-sm font-bold text-[#1B1C1D]">Experiential Qualities (Il "Feel" del sistema)</h4>
                                 <ul class="list-disc list-inside text-xs text-[#444746] space-y-1">
-                                    <li><strong>Suppleness (Pliability/Morbidezza):</strong> Una "danza emotiva e sociale" tra utente e sistema; accoppiamento stretto e fluido tra movimento ed effetto.</li>
-                                    <li><strong>Evocative Balance:</strong> Il design evoca memorie corporee familiari ma mantiene un grado di ambiguità per lasciare spazio a interpretazioni personali.</li>
-                                    <li><strong>Machine Aesthetics:</strong> Mettere a nudo il funzionamento crudo della tecnologia, generando esperienze volutamente inquietanti e "stranianti" per indurre attenzione (es. Metaphone).</li>
+                                    <li><strong>Suppleness (Pliability/Morbidezza):</strong> L'interazione deve fluire morbidamente, senza strappi, come una "danza emotiva" tra utente e sistema.</li>
+                                    <li><strong>Evocative Balance:</strong> Il design deve evocare memorie corporee e affettive familiari, ma mantenere un grado di ambiguità per lasciare all'utente lo spazio di nuove interpretazioni personali.</li>
+                                    <li><strong>Machine Aesthetics:</strong> Mettere a nudo il funzionamento grezzo e meccanico/algoritmico della tecnologia per generare un'esperienza volutamente straniante, inquietante, che innalza lo stato di allerta dell'utente.</li>
                                 </ul>
                             </div>
                         </div>
                     </div>
 
                     <div class="bg-[#D3E3FD]/30 p-5 rounded-xl border border-[#0B57D0]/30 space-y-3">
-                        <h4 class="text-sm font-bold text-[#041E49] flex items-center gap-2"><span class="google-symbols text-sm">build</span> Metodi Pratici per il Progettista</h4>
+                        <h4 class="text-sm font-bold text-[#041E49] flex items-center gap-2"><span class="google-symbols text-sm">build</span> Metodi e Tattiche Pratiche per il Designer</h4>
                         <p class="text-xs text-[#444746] leading-relaxed">
-                            Per passare dal corpo all'artefatto, il designer deve usare metodi in prima persona:
+                            Per passare dal soma all'artefatto, il progettista deve applicare metodi in prima persona:
                         </p>
                         <ul class="text-xs text-[#444746] list-disc list-inside space-y-2 mt-2">
-                            <li><strong>Soma Slowstorming:</strong> Ideazione lenta e riflessiva, successiva a pratiche corporee (es. Feldenkrais), basata sull'ascolto del corpo, in contrasto con la fretta del brainstorming classico.</li>
-                            <li><strong>Aesthetic Laborations (A-labs):</strong> Testare materiali e prototipi da bendati per annullare la vista e far emergere la complessità tattile e aptica in contesti sociali giocosi.</li>
-                            <li><strong>Embodied Sketching:</strong> Disegnare l'interazione usando il movimento e il corpo nello spazio fisico di destinazione (Bodystorming, "Move to be moved").</li>
-                            <li><strong>Inspirational Bits:</strong> Costruire sensori "quick-and-dirty" con lo scopo di far "sentire fisicamente" le proprietà del materiale digitale (es. latenza, ritmo).</li>
-                            <li><strong>Articolazione ed Evaluazione:</strong> L'esperienza somaestetica è soggettiva. Oltre ai *Body Sheets* (disegni per colorare calore/tensione), si valuta l'empatia e l'attivazione della consapevolezza corporea, superando il concetto di semplice "usabilità". L'utente è un <em>Soma Co-creator</em>.</li>
+                            <li><strong>Soma Slowstorming:</strong> Un brainstorming lento, onesto e viscerale. Avviene tipicamente sdraiati a terra <em>dopo</em> aver eseguito una pratica corporea profonda (es. Feldenkrais). Evita la fretta mentale per favorire idee ancorate alle sensazioni fisiche.</li>
+                            <li><strong>Aesthetic Laborations (A-labs):</strong> Test in cui i designer si bendano per annullare il dominio della vista (senso "razionale") e far emergere la complessità aptica e tattile dei materiali (es. tessuti che vibrano). Spinge le interazioni verso l'esplorazione ludica.</li>
+                            <li><strong>Embodied Sketching (Bodystorming):</strong> Schizzare l'idea usando il proprio corpo e il movimento all'interno dello spazio fisico di destinazione, invece che su carta. L'input deve essere costruito partendo dal movimento umano, improvvisando l'interazione con "finta" tecnologia.</li>
+                            <li><strong>Inspirational Bits:</strong> Costruire rapidamente sensori grezzi ("quick-and-dirty") non per risolvere problemi, ma per far "sentire fisicamente" le proprietà del materiale digitale all'intero team (es. trasformare il segnale Wi-Fi in un suono spaziale o percepire fisicamente la latenza di un algoritmo).</li>
+                            <li><strong>Tattiche di Straniamento e Valutazione:</strong> "Hackerare" il movimento abituale (es. camminare tenendo un filo in bocca con altri) per riattivare la percezione spaziale. Per la validazione sui test utente, superare l'usabilità logica sostituendo i classici questionari con strumenti somatici come i <strong>Body Sheets</strong> (sagome del corpo dove gli utenti colorano tensione, calore o rilassamento) o la manipolazione di argilla malleabile (<em>Malleable Clay</em>) per esprimere lo stato fisico prima e dopo l'esperienza. L'utente diviene così un vero e proprio <em>Soma Co-Creator</em>.</li>
                         </ul>
                     </div>
                 </article>
@@ -592,7 +659,7 @@
             </div>
             
             <div class="px-6 py-3 border-t border-[#DCDFE5] bg-[#F8F9FA] shrink-0 text-center text-xs text-[#444746] mono">
-                Manuale Teorico Operativo v4.0 • Fine del Documento • <span class="text-[#0B57D0] font-bold">PRONTO PER LA PROGETTAZIONE IxD</span>
+                Manuale Teorico Operativo v5.0 (Integrazione Wearable & Aptica) • Fine del Documento
             </div>
         </section>
     </main>
